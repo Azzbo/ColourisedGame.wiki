@@ -1,0 +1,1 @@
+This page includes all controls and keybindings for Colourised.
