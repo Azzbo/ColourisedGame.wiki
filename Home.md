@@ -4,7 +4,7 @@ On this Wiki you will be able to find the naming conventions used for all art as
 
 Click the link to be redirected to each page from this list.
 
-[Games Texts](https://github.com/Azzbo/ColourisedGame.wiki.git).
+[Games Texts](https://github.com/Azzbo/ColourisedGame/wiki/Text-Files).
 Key Bindings.
 Naming Conventions.
 
