@@ -1,4 +1,4 @@
-Colourised - Game Intro Short Story by Griffin Leadabrand
+Colourised - Game Intro Short Story
 
 In the Glade of the Forever Tree the Warden Flit watched while the setting sun painted the sky with dancing, changing colours. Enjoying the sight, as the blue sky became filled with a brilliant array of yellow streaks and soft orange glows, Flit walked under the canopy’s branches, feeling the sun’s warmth on his skin. 
 
