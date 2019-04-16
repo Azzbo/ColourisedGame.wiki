@@ -4,9 +4,10 @@ On this Wiki you will be able to find the naming conventions used for all art as
 
 Click the link to be redirected to each page from this list.
 
-Text files
-Key Bindings
-Naming Conventions
+Text files.
+Key Bindings.
+Naming Conventions.
+
 
 
 
