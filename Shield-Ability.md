@@ -10,7 +10,7 @@ The shape of the crystal as seen in the game and on the HUD is a _shape_____ sha
 
 The crystal has an active duration of __time_____ seconds after which it will stop working. 
 
-You need to find _number___ small __colour____ coloured broken crystal shard to repower your Shield ability.
+You need to find _**number**___ small __colour____ coloured broken crystal shard to repower your Shield ability.
 
 Shield ability is triggered by hitting/holding the __key/button____ button/key.
 
