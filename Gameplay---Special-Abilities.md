@@ -30,7 +30,7 @@ Crystals on the HUD are coloured relative to the large coloured crystal piece Fl
 
 Powered Abilities:
 
-Shield
+[Shield](https://github.com/Azzbo/ColourisedGame/wiki/Shield-Ability)
 Projectile
 Pacify
 Portal
