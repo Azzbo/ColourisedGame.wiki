@@ -6,7 +6,7 @@ Flit needs to return at least one large piece of broken coloured crystal to the 
 
 The colour of the crystal is ______
 
-The shape of the crystal as seen on the HUD is a ______ shape.
+The shape of the crystal as seen in the game and on the HUD is a ______ shape.
 
 The crystal has an active duration of _______ seconds after which it will stop working. 
 
