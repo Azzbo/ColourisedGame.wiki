@@ -24,7 +24,7 @@ Flit must return at least one large piece of Colour Crystal to the Wolpertings t
 
 Powered Abilities are unlocked by receiving the colour crystals that the Wolpertings provide. 
 
-Powered Abilities are represented on the HUD as a specially-shaped crystal. 
+Powered Abilities are represented on the HUD as a specially-shaped crystal at the tip of the staff-shaped health bar. 
 
 Crystals on the HUD are coloured relative to the large coloured crystal piece Flit provides to the Wolpertings.
 
