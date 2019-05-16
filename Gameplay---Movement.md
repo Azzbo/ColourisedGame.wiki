@@ -6,3 +6,9 @@ The base range of movements are:
 [Jumping While Stationary](https://github.com/Azzbo/ColourisedGame/wiki/Jumping-While-Stationary). 
 [Jumping While Running](https://github.com/Azzbo/ColourisedGame/wiki/Jumping-While-Running).
 
+Link to Powered Abilities Page
+
+Link to Health Page
+
+Link to Damage Page
+
