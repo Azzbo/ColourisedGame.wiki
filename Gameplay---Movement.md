@@ -4,5 +4,5 @@ The base range of movements are:
 [Standing Idle](https://github.com/Azzbo/ColourisedGame/wiki/Movements---Standing-Idle).
 [Running](https://github.com/Azzbo/ColourisedGame/wiki/Movements---Running).
 [Jumping While Stationary](https://github.com/Azzbo/ColourisedGame/wiki/Jumping-While-Stationary). 
-Jumping while Running.
+[Jumping While Running](https://github.com/Azzbo/ColourisedGame/wiki/Jumping-While-Running).
 
