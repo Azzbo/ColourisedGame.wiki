@@ -1,4 +1,4 @@
-Special Abilities and Colour Crystal Pieces: 
+Powered Abilities and Colour Crystal Pieces: 
 
 In Colourised the main protagonist, Flit, is tasked with collecting broken Colour Crystal pieces. 
 
