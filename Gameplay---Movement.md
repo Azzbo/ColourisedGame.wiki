@@ -1,4 +1,4 @@
-This is a Hub page for all pages that are related to movements.
+This is a Hub Page for all Pages that are related to Movements.
 The base range of movements are:
 
 [Standing Idle](https://github.com/Azzbo/ColourisedGame/wiki/Movements---Standing-Idle)
