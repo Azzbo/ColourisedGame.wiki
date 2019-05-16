@@ -12,7 +12,6 @@ The base range of movements are:
 
 
 [Link to Powered Abilities Page](https://github.com/Azzbo/ColourisedGame/wiki/Gameplay-Powered-Abilities).
-
 [Link to Health Page](https://github.com/Azzbo/ColourisedGame/wiki/Health).
 
 Link to Damage Page.
