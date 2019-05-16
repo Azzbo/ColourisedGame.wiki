@@ -8,3 +8,4 @@ Click the link to be redirected to each page from this list.
 [Controls and Key Bindings](https://github.com/Azzbo/ColourisedGame/wiki/Key-Bindings).
 [Naming Conventions](https://github.com/Azzbo/ColourisedGame/wiki/Naming-Conventions).
 [Gameplay - Special Abilities](https://github.com/Azzbo/ColourisedGame/wiki/Gameplay---Special-Abilities)
+[Aesthetics](https://github.com/Azzbo/ColourisedGame/wiki/Aesthetics)
