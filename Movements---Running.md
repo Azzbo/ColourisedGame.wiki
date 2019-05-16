@@ -1,0 +1,1 @@
+In Colourised Flit moves around the world by running from place to place. This page is dedicated to the parameters surrounding this movement.
