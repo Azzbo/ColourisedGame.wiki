@@ -1,0 +1,1 @@
+In Colourised Flit can do a vertical jump while standing stationary. This page is dedicated to the parameters surrounding this movement.
