@@ -1,3 +1,3 @@
 This page is dedicated to Health and the Sigil Mask HUD.
 
-Health mask sprite : [Imgur](https://imgur.com/HooebL8)
+Health mask sprite :![sprite]([img]https://i.imgur.com/HooebL8.jpg[/img])
