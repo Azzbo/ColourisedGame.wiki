@@ -9,7 +9,7 @@ Flit's intended idle is to have him bouncing slightly on the spot, with movement
 ### Other Movements
 
 - [[Running | Movements Running ]]
-- [[Stationary Jumping | Jumping While Stationary ]]
+- [[Stationary Jump | Jumping While Stationary ]]
 - [[Running Jump | Jumping While Running]]
 
 <video src="videos/FlitIdle.mp4" width="320" height="200" controls preload></video>
