@@ -14,6 +14,6 @@ In Unity, Flit responds to the left and right keys by running. He changes direct
 ***
 ### Other Movements
 
-- [[Stationary Jumping | Jumping While Stationary ]]
+- [[Stationary Jump | Jumping While Stationary ]]
 - [[Running Jump | Jumping While Running]]
 - [[Idle | Movements Standing Idle]]
