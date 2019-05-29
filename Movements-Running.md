@@ -10,3 +10,10 @@ Flit's body and weight are positioned forward, and he runs in a continuous cycle
 ***
 In Unity, Flit responds to the left and right keys by running. He changes directions by flipping horizontally. Flit's movements are quite jerky, and his forearm's aren't swinging properly, making the movement look strange. The looping mechanic also seems a little off, meaning the cycle looks disjointed.
 ![FlitRunGIF](https://user-images.githubusercontent.com/48344245/58549329-d46c6400-823d-11e9-9538-1c8102439694.gif)
+
+***
+### Other Movements
+
+- [[Stationary Jumping | Jumping While Stationary ]]
+- [[Running Jump | Jumping While Running]]
+- [[Idle | Movements Standing Idle]]
