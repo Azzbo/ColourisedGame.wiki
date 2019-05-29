@@ -12,3 +12,11 @@ In Unity, Flit's jumps are currently quite high, and he continues swinging his l
 
 ![FlitJumpGIF](https://user-images.githubusercontent.com/48344245/58549237-a850e300-823d-11e9-8a39-af2afc29f896.gif)
 
+***
+### Other Movements
+
+- [[Running | Movements Running ]]
+- [[Stationary Jump | Jumping While Stationary ]]
+- [[Idle | Movements Standing Idle]]
+
+
