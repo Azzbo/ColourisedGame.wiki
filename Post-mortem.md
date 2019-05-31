@@ -1,6 +1,6 @@
 # **1. What went right/worked well or better than expected?**
 * Concepting – idea dev
-* Level blackout looks better than expected
+* Level blockout looks better than expected
 * Trello was useful
 * Git worked really well (once we all knew how to use it)
 # **2. What went wrong/didn’t really work?**
