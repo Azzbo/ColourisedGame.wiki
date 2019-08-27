@@ -11,4 +11,4 @@ The level is set amongst the branches of the trees, and it is implied that the s
 
 Here is the Colour palette for Level One of Colourised:
 
-![]([img]https://i.imgur.com/KPIxVv1.png[/img])
+![](https://imgur.com/KPIxVv1)
