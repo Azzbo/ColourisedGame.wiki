@@ -8,3 +8,7 @@ Parts of the level are affected by the main antagonistic force of the game, and 
 The environment of the introductory level is structured around two core concepts: a forest setting, and the colour red. As the game's main mechanic revolves around colour, it was narrowed down early during planning that each level should be based on a separate colour and environment. Due to the restrictive colour scheme, the design of the forest setting as a whole fell more in-line with temperate, autumnal forests, as opposed to a jungle or taiga based ones. 
 
 The level is set amongst the branches of the trees, and it is implied that the scale of the player is smaller than the norm. 
+
+Here is the Colour palette for Level One of Colourised:
+
+![](https://imgur.com/KPIxVv1)
